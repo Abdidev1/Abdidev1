@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hey, I'm Abdullah Mohsin</h1>
-  <p>Founder &amp; Senior Engineer at Apex Realms Studios · Creator of Splitt · Hack Clubber</p>
+  <p>Founder &amp; Senior Engineer at Apex Realms Studios · Founder of Splitt · Hack Clubber</p>
   <p><em>"Jack of all trades, master of none."</em></p>
   <p>
     <a href="https://abdullahmohsin.vercel.app">Portfolio</a> ·
