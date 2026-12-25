@@ -1,52 +1,43 @@
 <div align="center">
-  <h1>Hey, I'm Abdullah Mohsin 👋</h1>
-  <p><strong>Founder & Senior Engineer of Apex Realms Studios | Game Programmer | Hack Club Contributor</strong></p>
-
-  <!-- Quote -->
-  <p><i>"Jack of all trades, master of none, though oftentimes better than a master of one."</i></p>
-
+  <h1>Hey, I'm Abdullah Mohsin</h1>
+  <p>Founder &amp; Senior Engineer at Apex Realms Studios · Creator of Splitt · Hack Clubber</p>
+  <p><em>"Jack of all trades, master of none."</em></p>
   <p>
-    <a href="https://abdidev1.github.io/Abdullah-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Website-blueviolet?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"></a>
-    <a href="mailto:mustafamohsin976@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-purple?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+    <a href="https://abdullahmohsin.vercel.app">Portfolio</a> ·
+    <a href="https://www.linkedin.com/in/abdullah-mohsin-b677b0426/">LinkedIn</a> ·
+    <a href="https://www.instagram.com/abdullahmhsin/">Instagram</a> ·
+    <a href="https://x.com/abdullahmhsin">X</a> ·
+    <a href="https://www.facebook.com/abdullahmohsin1824/">Facebook</a> ·
+    <a href="mailto:mustafamohsin976@gmail.com">Email</a>
   </p>
 </div>
 
 ---
 
-### 💫 About Me
+### About
 
-I am a software engineer, game creator, and programmer based in Lahore, Pakistan. I balance building large-scale interactive environments with rapid software prototyping through global developer communities. 
+Hey, I'm Abdullah Mohsin from Lahore, Pakistan. I build Roblox experiences, 2D jam games, and small web apps.
 
--  **Apex Realms Studios:** Founder and Lead Developer. I handle the architecture, Luau scripting, optimization, and project deployment completely solo.
--  **Aethur:** Core contributor focusing on community engineering and deployment scaling strategies, supporting networks with over 108M+ collective engagements.
--  **Hack Clubber:** Active participant in Hack Club global programs (**Horizons**, **Beest**, **Flavourtown**) and local flagship hackathons like **Campfire Lahore**, where I shipped a complete dungeon crawler with Team Dungeon in under 48 hours.
+- **Apex Realms Studios:** Founder and Senior Engineer working on *Pixel Climb*, *Obby, But Every 5 Stages You Get A Lucky Block*, *Interstellar Glass Bridge*, and *Badges for Absolutely Everything*.
+- **Splitt:** Built and shipped [splitt.qd.je](https://splitt.qd.je), a bill and expense splitting app.
+- **Aethur:** Community contributor around a multi-game Roblox network (108M+ collective engagements cited in older network stats).
+- **Hack Club:** Took part in online YSWS programs (**Horizons**, **Flavortown**, **Beest**) and in-person Lahore jams—shipped *Dungeon Crawler* with Team Dungeons at **Campfire Flagship** (Feb 2026) and *Deflecto* leading Team Sonion at **Haven** (Nov 2026).
 
----
+### Stack
 
-###  Tech Stack & Skills
+Luau, Godot 4, GameMaker Studio, HTML, CSS, JavaScript, Next.js, Tailwind CSS, Supabase, Python, Git, VS Code.
 
-- **Languages & Frameworks:** Luau (Roblox Engine), Python, JavaScript, HTML5, CSS3
-- **Tools & Environments:** Roblox Studio, Git/GitHub, GameMaker, VS Code
-
----
-### 📊 Performance & Coding Stats
+### Activity
 
 <div align="center">
-  <!-- Live Updating Contribution Activity Grid -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdidev1&theme=tokyonight&custom_title=Daily%20Contribution%20Activity&bg_color=1a1b27&color=ff79c6&line=bd93f9&point=ffffff" alt="Abdullah's Daily Activity Graph" />
-
-  <br/><br/>
-
-  <!-- Hackatime Live Analytics Dashboard -->
-  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=28494&api_domain=hackatime.hackclub.com&theme=darcula&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime Stats" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdidev1&theme=tokyonight&custom_title=Daily%20Contribution%20Activity&bg_color=0d0b14&color=9D00FF&line=9D00FF&point=ffffff" alt="Daily contribution activity" />
+  <br /><br />
+  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=28494&api_domain=hackatime.hackclub.com&theme=darcula&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime stats" />
 </div>
----
 
-###  Global Impact & Scale
-- **116M+** Total Combined Project & Studio Visits 📈
-- **48 Hours** Campfire Flagship Game Jam Game Shipped on Itch.io
-- **100%** Solo Programming & Engineering for Apex Realms Studios
+- 6K+ all-time Roblox visits across Apex Realms Studios games, 1K+ Roblox community members (started June 2025).
+- 2 Lahore Hack Club game jams shipped (*Dungeon Crawler* and *Deflecto*).
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=abdidev1&color=blueviolet&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Abdidev1&color=9D00FF&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
