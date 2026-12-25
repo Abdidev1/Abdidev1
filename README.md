@@ -30,8 +30,6 @@ Luau, Godot 4, GameMaker Studio, HTML, CSS, JavaScript, Next.js, Tailwind CSS, S
 ### Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdidev1&theme=tokyonight&custom_title=Daily%20Contribution%20Activity&bg_color=0d0b14&color=9D00FF&line=9D00FF&point=ffffff" alt="Daily contribution activity" />
-  <br /><br />
   <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=28494&api_domain=hackatime.hackclub.com&theme=darcula&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime stats" />
 </div>
 
