@@ -19,7 +19,7 @@
 Hey, I'm Abdullah Mohsin from Lahore, Pakistan. I build Roblox experiences, 2D jam games, and small web apps.
 
 - **Apex Realms Studios:** Founder and Senior Engineer working on *Pixel Climb*, *Obby, But Every 5 Stages You Get A Lucky Block*, *Interstellar Glass Bridge*, and *Badges for Absolutely Everything*.
-- **Splitt:** Built and shipped [splitt.qd.je](https://splitt.qd.je), a bill and expense splitting app.
+- **Splitt:** Founded Splitt, a bill and expense splitting app.
 - **Aethur:** Community contributor around a multi-game Roblox network (108M+ collective engagements cited in older network stats).
 - **Hack Club:** Took part in online YSWS programs (**Horizons**, **Flavortown**, **Beest**) and in-person Lahore jams—shipped *Dungeon Crawler* with Team Dungeons at **Campfire Flagship** (Feb 2026) and *Deflecto* leading Team Sonion at **Haven** (Nov 2026).
 
